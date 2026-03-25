@@ -417,4 +417,11 @@ GET /chats                                // Latest (no cursor param)
 
 ---
 
+
+## Resources
+ 
+- [iOS Messenger System Design Interview](https://www.youtube.com/watch?v=m6ab37t2ypQ) — YouTube
+ 
+---
+ 
 *This document reflects the design decisions from a system design interview session, incorporating feedback on cursor pagination, WebSocket lifecycle management, Repository pattern ownership, and image caching strategy.*
